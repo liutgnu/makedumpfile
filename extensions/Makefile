@@ -6,7 +6,7 @@ all: $(CONTRIB_SO)
 amdgpu_filter.so: maple_tree.c
 
 $(CONTRIB_SO): %.so: %.c
-	$(CC) -O2 -g -fPIC -shared -Wl,-T,../makedumpfile.ld -o $@ $^
+	$(CC) -O2 -g -fPIC -shared -o $@ $^
 
 clean:
 	rm -f $(CONTRIB_SO)

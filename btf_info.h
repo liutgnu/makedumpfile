@@ -36,7 +36,7 @@ void cleanup_btf(void);
 	struct ktype_info _GEN_NAME(MOD, S, M) = {		\
 		#MOD, #S, #M, R, R, 0, 0, 0, 0, -1		\
 	};							\
-	__attribute__((section(".init_ktypes"), used))		\
+	__attribute__((section("init_ktypes"), used))		\
 	struct ktype_info * _GEN_NAME_PTR(_ptr, _GEN_NAME(MOD, S, M)) = &_GEN_NAME(MOD, S, M)
 
 /*
@@ -62,7 +62,7 @@ void cleanup_btf(void);
 	struct ktype_info _GEN_NAME(MOD, S) = {			\
 		#MOD, #S, 0, R, 0, 0, 0, 0, 0, -1		\
 	};							\
-	__attribute__((section(".init_ktypes"), used))		\
+	__attribute__((section("init_ktypes"), used))		\
 	struct ktype_info * _GEN_NAME_PTR(_ptr, _GEN_NAME(MOD, S)) = &_GEN_NAME(MOD, S)
 
 #define INIT_MOD_STRUCT(MOD, S)		_INIT_MOD_STRUCT_RQD(MOD, S, 1)

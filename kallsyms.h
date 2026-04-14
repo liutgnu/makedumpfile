@@ -18,7 +18,7 @@ struct ksym_info {
 	struct ksym_info _##MOD##_##SYM = {		\
 		#MOD, #SYM, R, 0, -1			\
 	};						\
-	__attribute__((section(".init_ksyms"), used))	\
+	__attribute__((section("init_ksyms"), used))	\
 	struct ksym_info * _ptr_##MOD##_##SYM = &_##MOD##_##SYM
 
 #define GET_MOD_SYM(MOD, SYM) (_##MOD##_##SYM.value)
